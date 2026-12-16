@@ -156,9 +156,9 @@
     }),
     library: Object.freeze({
       SITE_TYPE: 'LIBRARY',
-      SEO_TITLE: "ห้องสมุดประชาชนอำเภอคลองหลวง",
-      SEO_DESCRIPTION: "ห้องสมุดประชาชนอำเภอคลองหลวง",
-      MAIN_EXEC_URL: 'https://script.google.com/macros/s/AKfycbwEyW2Ae4hQL-elwkFIxTwwFOXG2vOdVDmlTRYQOsxUdeZ06SunlTv9r9PdZIto7Xxhjg/exec',
+      SEO_TITLE: "ห้องสมุดประชาชนอำเภอบ่อเกลือ",
+      SEO_DESCRIPTION: "ห้องสมุดประชาชนอำเภอบ่อเกลือ",
+      MAIN_EXEC_URL: 'https://script.google.com/macros/s/AKfycbyZtomG9lrTDvpxsb7EcWLgYZ5YfDP9HhpTREs4fK_dg8uP1Dv7d47QwlsvMoyzya4Ceg/exec',
       CACHE_PREFIX: 'LP360:LIBRARY:MAIN:'
     }),
   });
