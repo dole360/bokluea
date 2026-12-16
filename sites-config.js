@@ -68,10 +68,10 @@
   const SITES = Object.freeze({
     "district": Object.freeze({
       SITE_TYPE: 'DISTRICT',
-      SEO_TITLE: "ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอคลองหลวง",
+      SEO_TITLE: "ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอบ่อเกลือ",
       SEO_DESCRIPTION: "เว็บไซต์ศูนย์ส่งเสริมการเรียนรู้ระดับอำเภอ",
-      MAIN_EXEC_URL: "https://script.google.com/macros/s/AKfycbyl-9SQIf_qgv7ZQAZi_cjMcpV5Dbu-YbFAmS-URqBo5D1Ocn-nH9h-lYTgDStv18h1/exec",
-      STUDENT_PROFILE_EXEC_URL: "https://script.google.com/macros/s/AKfycbx9EEgCLXCngXdCv0nWZiJ-RE-d0DyDpmvQrGyIKXE0ngtGP7GL6FvQGrk_QYn4_l6ZhQ/exec",
+      MAIN_EXEC_URL: "https://script.google.com/macros/s/AKfycbyHhFW2OXcQTKdePVlRMivkDld2irzWEZD7aaLut5nJBuol3PEqnM6jacvxkTr3IC1J/exec",
+      STUDENT_PROFILE_EXEC_URL: "https://script.google.com/macros/s/AKfycbzLKC51XXtlACrllRhZxgCbh74Bu8xk5rcSSl2V8a1PQ3olc7RsVEQ0G0BL9I0TdraA7g/exec",
       CACHE_PREFIX: "LP360:DISTRICT:"
     }),
     "khlong1": Object.freeze({
